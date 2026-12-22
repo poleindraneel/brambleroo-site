@@ -1,0 +1,26 @@
+@font-face{font-family:Fredoka;src:url(fonts/Fredoka-Medium.ttf)}
+@font-face{font-family:FredokaB;src:url(fonts/Fredoka-Bold.ttf)}
+:root{--cocoa:#4A3328;--cream:#FFF6E3;--sage:#D1E0CC;--sky:#CCE3F2;--coral:#E0463C}
+*{box-sizing:border-box}
+body{margin:0;font-family:Fredoka,system-ui,sans-serif;color:var(--cocoa);background:#FFFDF7;line-height:1.55}
+a{color:var(--cocoa)}
+header{background:var(--cream);padding:18px 6vw;display:flex;align-items:center;gap:14px}
+header img{height:54px} header b{font-family:FredokaB;font-size:22px}
+header nav{margin-left:auto;display:flex;gap:18px;font-size:15px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:4vw;align-items:center;padding:48px 6vw;background:linear-gradient(var(--cream),#FFFDF7)}
+.hero h1{font-family:FredokaB;font-size:clamp(30px,4vw,48px);line-height:1.15;margin:0 0 14px}
+.hero img{width:100%;border-radius:22px}
+section{padding:40px 6vw}
+h2{font-family:FredokaB;font-size:30px;margin:0 0 18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.card{background:var(--cream);border-radius:22px;padding:22px}
+.card img{width:100%;border-radius:12px;margin-bottom:12px}
+.card h3{font-family:FredokaB;margin:4px 0 6px}
+.price{font-family:FredokaB;font-size:22px}
+.btn{display:inline-block;background:var(--cocoa);color:var(--cream);padding:12px 22px;border-radius:999px;text-decoration:none;font-family:FredokaB}
+.note{font-size:14px;color:#7a685c}
+footer{background:var(--cocoa);color:var(--cream);padding:26px 6vw;font-size:14px}
+footer a{color:var(--cream);margin-right:18px}
+.legal{max-width:760px;padding:40px 6vw}
+.todo{background:#ffe1dc;color:#8a1d14;padding:0 4px;border-radius:4px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}header nav{display:none}}

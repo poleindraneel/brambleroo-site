@@ -12,7 +12,7 @@ header nav{margin-left:auto;display:flex;gap:18px;font-size:15px}
 .hero img{width:100%;border-radius:22px}
 section{padding:40px 6vw}
 h2{font-family:FredokaB;font-size:30px;margin:0 0 18px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;align-items:start}
 .card{background:var(--cream);border-radius:22px;padding:22px}
 .card img{width:100%;border-radius:12px;margin-bottom:12px}
 .card h3{font-family:FredokaB;margin:4px 0 6px}
@@ -23,4 +23,4 @@ footer{background:var(--cocoa);color:var(--cream);padding:26px 6vw;font-size:14p
 footer a{color:var(--cream);margin-right:18px}
 .legal{max-width:760px;padding:40px 6vw}
 .todo{background:#ffe1dc;color:#8a1d14;padding:0 4px;border-radius:4px}
-@media(max-width:760px){.hero{grid-template-columns:1fr}header nav{display:none}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}header{flex-wrap:wrap}header nav{margin-left:0;width:100%;flex-wrap:wrap;gap:12px}}
